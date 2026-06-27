@@ -3,7 +3,7 @@ from mask_utils import generate_sample_mask, get_contour
 from mesh_overlay import draw_fake_mesh
 
 cap = cv2.VideoCapture("video.mp4")
-
+ 
 tracker = cv2.TrackerCSRT_create()
 initialized = False
 
